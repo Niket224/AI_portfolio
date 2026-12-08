@@ -4,3 +4,4 @@ groq
 pydantic
 pypdf
 python-dotenv
+google-genai>=3.7.0

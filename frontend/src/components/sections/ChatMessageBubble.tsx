@@ -3,9 +3,15 @@ import type { ChatMessage } from '../../types/chat'
 
 interface ChatMessageBubbleProps {
   message: ChatMessage
+  onRetry?: () => void
+  retryDisabled?: boolean
 }
 
-export function ChatMessageBubble({ message }: ChatMessageBubbleProps) {
+export function ChatMessageBubble({
+  message,
+  onRetry,
+  retryDisabled = false,
+}: ChatMessageBubbleProps) {
   const isUserMessage = message.role === 'user'
 
   return (
@@ -44,6 +50,24 @@ export function ChatMessageBubble({ message }: ChatMessageBubbleProps) {
             </ReactMarkdown>
           </div>
         )}
+        {!isUserMessage && (message.status === 'error' || message.status === 'stopped') ? (
+          <div className="mt-3 flex items-center justify-between gap-3 border-t border-border pt-2 text-xs">
+            <span className="text-muted">
+              {message.status === 'stopped' ? 'Generation stopped.' : 'This response did not complete.'}
+            </span>
+            {message.retryable !== false ? (
+              <button
+                aria-label="Retry assistant response"
+                className="min-h-8 shrink-0 rounded-lg px-2 font-medium text-foreground underline-offset-4 hover:bg-surface hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+                disabled={retryDisabled}
+                onClick={onRetry}
+                type="button"
+              >
+                Retry
+              </button>
+            ) : null}
+          </div>
+        ) : null}
       </div>
     </article>
   )

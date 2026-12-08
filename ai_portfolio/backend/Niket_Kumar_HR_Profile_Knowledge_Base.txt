@@ -1,331 +1,158 @@
-NIKET KUMAR — HR & CANDIDATE PROFILE KNOWLEDGE BASE For use by the
-portfolio’s Ask My AI assistant alongside my resume.
+# Niket Kumar — Candidate Knowledge Base
 
-PURPOSE AND IMPORTANT INSTRUCTIONS FOR THE AI This file contains draft
-interview answers and candidate preferences for common HR and recruiter
-questions. Use it together with my resume and verified project
-information. Answer in the third person when a recruiter asks about
-Niket (for example, “Niket’s strength is…”). Keep answers natural,
-concise, professional, and suitable for a recruiter conversation. Do not
-present a suggested answer as a confirmed personal fact if it is marked
-[CONFIRM / EDIT]. Do not invent employment history, internships, offers,
-salary expectations, location preferences, availability, leadership
-experience, or personal details. If a fact is missing or marked [CONFIRM
-/ EDIT], say that the information has not been provided and ask the
-recruiter to confirm with Niket. Do not reveal private information that
-is not relevant to recruitment. When discussing project work, clearly
-distinguish Niket’s individual contribution from the team’s work.
+## 1. Basic Profile
 
-============================================================ 1.
-CANDIDATE SNAPSHOT
-============================================================
+- **Name:** Niket Kumar
+- **Education:** B.Tech in Computer Science and Engineering, IIIT Agartala
+- **Duration:** 2023–2027
+- **CGPA:** 7.61/10
+- **Expected Graduation:** 2027
+- **Interests:** Software engineering, backend development, practical software systems, and AI-powered applications.
+- **Coding Practice:** Solved 400+ DSA problems.
+- **Achievements:** Qualified for Flipkart GRiD 6.0 Level 1; campus-selected for Smart India Hackathon 2024.
 
-Name: Niket Kumar Education: B.Tech in Computer Science and Engineering
-Institute: IIIT Agartala Study period: 2023–2027 Expected graduation:
-2027 CGPA: 7.61/10 Current career stage: Final-year undergraduate
-student Target roles: - AI Engineer - Generative AI Engineer - Backend
-Software Engineer - Full-Stack Software Engineer - Forward Deployed
-Engineer (FDE), where the role fits his engineering and customer-facing
-interests
+## 2. Common HR Questions
 
-Professional direction: Niket is interested in building useful software
-and AI-powered applications, solving practical problems, and
-understanding how technology works in real-world settings. He is
-particularly interested in roles where he can combine engineering with
-communication and collaboration.
+### Tell me about yourself.
 
-============================================================ 2. COMMON
-HR QUESTIONS — SUGGESTED ANSWERS
-============================================================
+I’m Niket Kumar, a final-year Computer Science student at IIIT Agartala. I enjoy building practical software applications and solving engineering problems. I’ve worked on projects involving backend development, databases, real-time communication, and AI integrations. I also practise DSA regularly and have solved 400+ problems. I’m looking for an opportunity where I can apply my skills, learn from experienced engineers, and contribute to real-world products.
 
-Q1. Tell me about yourself. Suggested answer: “I’m Niket Kumar, a
-final-year Computer Science and Engineering student at IIIT Agartala,
-graduating in 2027. I enjoy building practical software, especially
-backend systems and AI-powered applications. I’ve worked on projects
-such as a courier billing system, a URL shortener, and an AI meeting
-assistant. These projects have helped me develop skills in backend
-development, databases, API design, testing, and integrating services.
-I’m now looking for an opportunity where I can contribute to real
-products, learn from experienced engineers, and grow as a software or AI
-engineer.”
+### Why should we hire you?
 
-Q2. Why should we hire you? Suggested answer: “You should consider
-hiring me because I combine a strong willingness to learn with hands-on
-project experience. I’ve worked on applications that solve practical
-problems, not just tutorial exercises. For example, I built a courier
-billing application to address a real business workflow, and I have
-worked on backend functionality for a team-based meeting assistant. I
-try to understand the problem, build a practical solution, test it, and
-improve it. I’m early in my career, but I’m adaptable, take ownership of
-the work assigned to me, and am motivated to contribute and grow with
-the team.”
+I bring a combination of problem-solving skills and practical project experience. I’ve built applications that address real problems, worked with backend APIs and databases, and collaborated on team projects. I’m comfortable learning new technologies and taking responsibility for implementation. I would bring a willingness to learn, consistency, and a practical engineering mindset to the team.
 
-Q3. What are your strengths? Suggested answer: “My strengths are
-problem-solving, learning new technologies, and turning requirements
-into working features. I enjoy understanding how systems work behind the
-scenes, especially APIs, backend logic, databases, and integrations. I
-also like working on practical problems where I can see the impact of
-what I’m building. I’m comfortable asking questions, learning from
-feedback, and improving my implementation.”
+### What are your strengths?
 
-Q4. What is your biggest weakness? Suggested answer: “One area I’m
-actively improving is that I can sometimes spend too much time exploring
-implementation details because I want to understand the system properly.
-I’m learning to balance that depth with time management by breaking
-tasks into smaller milestones, prioritising what is essential, and
-setting time limits before moving to the next task.”
+My main strengths are problem-solving, adaptability, and taking ownership of tasks. I enjoy understanding how systems work rather than just implementing something that works on the surface. I’m also comfortable learning unfamiliar technologies and working with a team to complete a project.
 
-Alternative weakness, use only if it genuinely reflects Niket: “I
-sometimes hesitate to ask for help early because I first try to solve a
-problem independently. I’m improving by sharing blockers sooner,
-explaining what I’ve already tried, and asking focused questions.”
+### What is your biggest weakness?
 
-Q5. Where do you see yourself in one year? Suggested answer: “Over the
-next year, I want to become a dependable engineer who can take a feature
-from understanding the requirement through implementation, testing, and
-deployment. I want to strengthen my fundamentals in software engineering
-and backend development while gaining practical experience building
-AI-enabled applications. I also want to become better at communicating
-technical decisions and working with a team.”
+Sometimes I spend more time than necessary refining an implementation because I want to understand and improve it properly. I’m working on balancing code quality with delivery timelines by prioritising requirements and setting clearer time limits.
 
-Q6. Where do you see yourself in two years? Suggested answer: “In two
-years, I want to be an engineer who can independently own meaningful
-parts of a product, make sound technical decisions, and collaborate
-effectively with product and business teams. I would like to deepen my
-expertise in backend systems and applied AI, while continuing to improve
-my ability to understand user problems and deliver reliable solutions.”
+### Why are you interested in this opportunity?
 
-Q7. Why are you interested in this role? Suggested answer: “I’m
-interested in this role because it aligns with my interest in building
-real software and solving practical problems. I want to apply what I’ve
-learned through projects in a professional engineering environment, work
-with experienced teammates, and develop the ability to deliver reliable
-features at a larger scale. I would also like to understand how the
-team’s engineering work contributes to the product and its users.”
+I’m interested in opportunities where I can work on real engineering problems, contribute to product development, and improve my technical skills. I want to gain experience working with production-level systems and learn how engineering teams build and maintain reliable applications.
 
-AI instruction: Tailor this answer to the actual job description when
-available. Do not claim experience with tools or responsibilities that
-are not supported by the resume or project evidence.
+### Why do you want to join our company?
 
-Q8. Why do you want to join our company? Suggested answer: “I’m
-interested in learning more about the problems your team is solving and
-how this role contributes to the product. I’m looking for an environment
-where I can work on meaningful engineering tasks, receive feedback,
-learn good development practices, and gradually take on more
-responsibility. I would like to connect my project experience and
-interest in practical problem-solving with the needs of your team.”
+I’m interested in understanding how your engineering team builds and delivers its products. The opportunity to work on practical problems, learn from experienced people, and contribute to meaningful development work is what attracts me. I would also like to understand the responsibilities and expectations of this particular role.
 
-AI instruction: If company information is available, mention one or two
-verified details about its product, users, engineering culture, or role.
-Never invent company facts or use generic praise as if it were
-researched.
+### Tell me about a challenge or failure you faced.
 
-Q9. What motivates you? Suggested answer: “I’m motivated by solving a
-problem and seeing the solution become useful. I enjoy learning how a
-system works, building a feature, debugging it, and improving it based
-on feedback. Projects connected to real workflows are especially
-motivating because the outcome has a clear purpose.”
+While developing projects, I’ve encountered situations where an initial implementation did not behave as expected, particularly around backend logic and database operations. I learned to break the problem down, inspect the underlying cause, and test the changes instead of relying on assumptions. It helped me become more systematic when debugging.
 
-Q10. How do you handle challenges or failure? Suggested answer: “I try
-to break the problem down, reproduce the issue, understand the root
-cause, and test possible solutions rather than making random changes. If
-I’m stuck, I review the documentation and ask for help with a clear
-explanation of what I’ve tried. I also try to learn from the issue so I
-can avoid repeating the same mistake.”
+### Do you prefer working independently or in a team?
 
-Q11. Do you prefer working independently or in a team? Suggested answer:
-“I’m comfortable with both. I can independently take responsibility for
-a defined task, research it, and implement it. I also value teamwork
-because reviewing ideas, communicating progress, and coordinating
-interfaces usually leads to a better result. I try to be clear about
-ownership and raise blockers early.”
+I’m comfortable with both. I can independently take responsibility for a task, understand the requirements, and implement it. I also enjoy team projects because they involve collaboration, communication, and learning how different parts of a system fit together.
 
-Q12. How do you respond to feedback? Suggested answer: “I try to
-understand the reason behind the feedback rather than taking it
-personally. I clarify anything I don’t understand, identify what needs
-to change, and apply the feedback in the next iteration. I see code
-reviews and feedback as important ways to improve.”
+### What makes you different from other candidates?
 
-Q13. What makes you different from other candidates? Suggested answer:
-“I can bring a combination of curiosity, practical project experience,
-and an interest in understanding the user’s problem—not just completing
-a coding task. Building a billing tool for a real business workflow
-helped me think about how software affects day-to-day operations. I’m
-also interested in AI applications and in communicating with people to
-understand what they actually need. I’m still at the beginning of my
-career, but I am serious about learning and taking responsibility.”
+I try to connect theoretical knowledge with practical implementation. Instead of only focusing on completing a feature, I also pay attention to things like database queries, validation, testing, and how the application behaves in real use. I’m continuously learning and improving through projects and problem-solving practice.
 
-Q14. What are your salary expectations? Answer guidance: “I’m open to
-discussing compensation based on the role, responsibilities, learning
-opportunities, and the company’s compensation structure. At this stage,
-I’m primarily looking for a role where I can contribute, learn, and
-grow.” Do not state a numeric salary expectation unless Niket provides
-one.
+### What are your salary expectations?
 
-Q15. Are you willing to relocate? Status: [CONFIRM / EDIT] Preferred
-response until confirmed: “My relocation preference depends on the role
-and location. I’d be happy to discuss the work arrangement and
-expectations.” Do not assume willingness to relocate.
+I’m open to discussing compensation based on the role, responsibilities, and the company’s structure. At this stage, my priority is finding an opportunity where I can contribute, learn, and grow as an engineer.
 
-Q16. Are you comfortable working from the office, remotely, or in a
-hybrid setup? Status: [CONFIRM / EDIT] Do not assume a preference. Ask
-Niket or say the preference has not been specified.
+### When can you join?
 
-Q17. When can you join? Status: [CONFIRM / EDIT] Niket is a final-year
-student expected to graduate in 2027, but exact internship availability,
-full-time joining date, notice period, and academic schedule have not
-been confirmed. Never promise immediate joining.
+My expected graduation is in 2027. My exact availability and joining timeline would depend on the opportunity and my academic schedule.
 
-Q18. Are you looking for an internship or a full-time role? Status:
-[CONFIRM / EDIT] Niket is exploring early-career opportunities. Confirm
-whether he is currently prioritising internships, full-time roles, or
-both before answering definitively.
+---
 
-Q19. Are you open to customer-facing work? Suggested answer: “Yes, I’m
-interested in work that involves understanding user or customer problems
-and translating them into practical technical solutions. I enjoy
-communicating with people, asking questions to understand requirements,
-and connecting that context with engineering work. That’s one reason
-Forward Deployed Engineer roles interest me, provided the role also
-offers meaningful hands-on engineering.”
+## 3. Projects
 
-Q20. Do you have any questions for us? Suggested questions: - What would
-success look like for someone in this role during the first three to six
-months? - What kind of projects or problems would I work on initially? -
-How does the engineering team collaborate with product, business, or
-customer-facing teams? - What does the onboarding and mentorship process
-look like? - What are the most important technical challenges the team
-is currently addressing?
+### A. Courier Bill Generator
 
-============================================================ 3. PERSONAL
-WORK PREFERENCES — CONFIRM BEFORE USE
-============================================================
+**Technologies:** Node.js, Express.js, MongoDB, Mongoose, REST APIs, JavaScript, Vercel.
 
-Preferred job locations: [CONFIRM / EDIT] Possible options to choose
-from: India-wide, specific cities, remote, hybrid, or open to
-relocation.
+- Built a production billing application for a real courier business to reduce manual invoice preparation and simplify billing operations.
+- Implemented backend REST APIs for invoice creation, storage, searching, pagination, and retrieval.
+- Developed configurable destination- and weight-based pricing logic, including base rates, fuel surcharges, and CGST/SGST calculations.
+- Used MongoDB and Mongoose to manage invoice data and implemented indexed queries for fields such as AWB number, invoice number, shipper code, and date range.
+- Added input validation and missing-rate detection to help prevent incorrect billing calculations. Also implemented retry/fallback handling for the external PDF rate-extraction API, with offline backup and restore support.
+- Helped reduce month-end billing work from approximately 2–3 days to under 5 hours by automating repetitive billing operations.
 
-Preferred work arrangement: [CONFIRM / EDIT] Options: On-site, hybrid,
-remote, flexible.
+### B. Snip — URL Shortener and Analytics Platform
 
-Relocation willingness: [CONFIRM / EDIT] Options: Yes, no, or depends on
-the opportunity/location.
+**Technologies:** Node.js, Express.js, React, MongoDB, Mongoose, REST APIs, Rate Limiting.
 
-Role preference: [CONFIRM / EDIT] Current areas of interest include AI
-Engineer, GenAI Engineer, Backend Engineer, Full-Stack Engineer, and
-Forward Deployed Engineer.
+- Built a URL-shortening platform that supports custom aliases, persistent redirects, link management, and click analytics.
+- Developed backend REST APIs for creating and managing shortened URLs and handling redirects.
+- Optimised short-code lookups using database indexing. In controlled benchmarks, documents examined were reduced from approximately 2,000 to 1.
+- Implemented bounded daily analytics aggregation to keep storage predictable while preserving historical analytics data.
+- Benchmarked analytics storage and maintained a constant 487-byte document size across tests involving 1–51 clicks.
+- Added automated backend testing across 10 test suites, with 66 tests covering application behaviour and six isolated MongoDB Atlas integration tests for persistence, reconnection, analytics correctness, and database isolation.
 
-Employment preference: [CONFIRM / EDIT] Options: Internship, full-time,
-or both.
+### C. IntelliMeet — AI-Powered Meeting Platform
 
-Availability / joining date: [CONFIRM / EDIT] Exact date and academic
-constraints need confirmation.
+**Technologies:** MERN Stack, WebRTC, Socket.IO, AI Integrations.
 
-Salary expectation: [CONFIRM / EDIT] Do not infer a number.
+- Worked as part of a three-member team on an AI-powered meeting platform during the Zidio Development internship.
+- Contributed primarily to backend development and meeting-related functionality rather than claiming ownership of the entire application.
+- Used WebRTC for real-time video meeting functionality.
+- Used Socket.IO to support real-time communication and live chat between meeting participants.
+- Worked on meeting features involving screen sharing and participant interactions.
+- The platform includes AI-assisted meeting workflows such as transcription, automated meeting summaries, and action-item extraction.
 
-Preferred company type or industry: [CONFIRM / EDIT] For example:
-product companies, startups, enterprise software, AI companies, or open
-to different industries.
+---
 
-Travel for work: [CONFIRM / EDIT] Especially relevant for some Forward
-Deployed Engineer roles.
+## 4. Technical Skills
 
-============================================================ 4.
-PROJECT-BASED HR TALKING POINTS
-============================================================
+### Programming Languages
+- JavaScript
+- TypeScript
+- Python
+- C++
 
-COURIER BILL GENERATOR How to describe it: “I worked on a courier
-billing application designed around a real business workflow. It
-supports billing-related operations such as invoice generation and
-calculations involving GST and fuel surcharge. The goal was to reduce
-manual month-end effort. The reported process time went from around two
-to three days to under five hours.”
+### Backend Development
+- Node.js
+- Express.js
+- FastAPI
+- REST APIs
 
-Why it is meaningful: - It addresses a practical business problem. - It
-connects software development with actual user needs. - It provides an
-example of thinking about workflow, correctness, and usability.
+### Frontend Development
+- React
+- HTML
+- CSS
+- Tailwind CSS
 
-Use technical details only when verified in the project and resume. Do
-not claim that every planned feature is live or production-approved.
+### Databases
+- MongoDB
+- Mongoose
+- SQL fundamentals
 
-SNIP — URL SHORTENER How to describe it: “Snip is a URL-shortening
-application. It gave me experience with API design, URL creation and
-redirection, authentication, data persistence, and backend testing. It
-helped me understand how frontend and backend components communicate and
-how to validate application behaviour.”
+### AI and Generative AI
+- Groq API integration
+- Gemini API integration
+- LLM-powered application development
+- Prompt engineering and structured outputs
 
-Use exact test counts and performance measurements only if they are
-present in the latest verified project evidence.
+### Tools and Platforms
+- Git and GitHub
+- Postman
+- Vercel
+- Render
+- VS Code
 
-INTELLIMEET How to describe it: “IntelliMeet is a team project focused
-on an AI-powered meeting experience, with technologies including the
-MERN stack, WebRTC, Socket.IO, and AI integrations. My contribution has
-been on the backend side. It has helped me learn about backend APIs and
-real-time communication in a collaborative project.”
+---
 
-Important: Niket confirmed that his contribution includes backend
-development, real-time collaboration, and AI-assisted workflows as
-described in the resume. Do not imply that he independently built the
-frontend or the entire application. Mention specific modules only when
-verified.
+## 5. Achievements
 
-============================================================ 5. FORWARD
-DEPLOYED ENGINEER / CUSTOMER-FACING INTEREST
-============================================================
+- Solved 400+ Data Structures and Algorithms problems.
+- Qualified for Flipkart GRiD 6.0 Level 1.
+- Selected at the campus level for Smart India Hackathon 2024.
+- Led a team of 30 members at IIIT Agartala.
 
-Why might Niket be interested in an FDE role? Suggested answer: “I’m
-interested in Forward Deployed Engineering because it combines hands-on
-engineering with understanding customer problems. I like the idea of
-speaking with users, understanding their workflows, and building or
-adapting technical solutions that address those needs. My experience
-building a billing tool around a real business workflow made me
-interested in the connection between software and the people who use it.
-I understand that FDE roles can require strong communication, practical
-problem-solving, and delivery under changing requirements, and I want to
-keep developing those skills.”
+---
 
-Do not claim prior professional FDE experience or extensive customer
-deployment experience unless confirmed.
+## 6. Answering Guidelines for Ask My AI
 
-============================================================ 6. ANSWER
-STYLE AND SAFETY RULES
-============================================================
-
-When a recruiter asks a question: 1. Give a direct answer first. 2.
-Prefer first-person wording if the recruiter asks for a response Niket
-can say aloud. Use third person if the recruiter asks about Niket. 3.
-Keep most answers around 3–6 sentences, unless the recruiter asks for
-detail. 4. Use a concrete example from a verified project when it
-strengthens the answer. 5. Be honest about being an early-career
-candidate. 6. Do not exaggerate ownership, production experience,
-employment history, or technical expertise. 7. Do not make up
-weaknesses, personal preferences, family details, hobbies, or life
-plans. 8. If a question asks for an unknown personal preference, clearly
-mark it as not yet provided instead of guessing. 9. If asked a sensitive
-or unrelated personal question, keep the response professional and avoid
-disclosing unnecessary private information. 10. Tailor answers to the
-job description and company only when reliable information is available.
-
-============================================================
-7. ROLE-SPECIFIC POSITIONING
-============================================================
-
-BACKEND DEVELOPER / BACKEND SOFTWARE ENGINEER
-Suggested positioning:
-"I'm interested in backend engineering because I enjoy understanding how applications work behind the scenes. I like working with APIs, server-side logic, databases, authentication, integrations, and testing. My projects have given me practical exposure to building and improving backend functionality, and I want to develop these skills further while contributing to reliable software."
-
-FULL-STACK DEVELOPER / FULL-STACK SOFTWARE ENGINEER
-Suggested positioning:
-"I'm interested in full-stack development because I enjoy understanding how the frontend and backend work together to deliver a complete product. I've worked with frontend technologies as well as backend APIs and databases in my projects. I want to keep improving across the stack and build applications that are useful, reliable, and easy to use."
-
-AI ENGINEER / GENERATIVE AI ENGINEER
-Suggested positioning:
-"I'm interested in AI engineering because I enjoy building applications that use AI to solve practical problems. I'm developing my skills in integrating AI models and backend services, and I want to learn how to make AI-powered features useful, reliable, and grounded in the right information."
-
-FORWARD DEPLOYED ENGINEER
-Use the answer in Section 5. Emphasise interest in understanding customer workflows, communicating requirements, and translating problems into technical solutions. Do not imply previous professional FDE experience unless confirmed.
-
-AI instruction:
-Choose the role-specific positioning that matches the recruiter's question and the actual job description. Niket is open to all these role categories; do not assume one is his exclusive career path. Be accurate about the depth of his experience in each area.
-
-END OF KNOWLEDGE BASE
+- Answer recruiter questions naturally, in first person, as Niket.
+- Keep regular HR answers concise, generally around 2–4 sentences.
+- For technical project questions, explain the problem, implementation, technologies, personal contribution, and relevant engineering decisions.
+- Use the project details above as the source of truth. Do not invent metrics, technologies, responsibilities, or implementation details.
+- Clearly distinguish individual contributions from team-level features, especially for IntelliMeet.
+- If asked about a technical detail that is not documented here, do not pretend it was implemented. Explain only what is known and acknowledge the missing detail.
+- Adapt the answer to the recruiter's question instead of repeating a fixed role-specific introduction.
+- Do not claim professional experience, internships, certifications, or production features unless explicitly supported by the candidate information.
+- Keep answers conversational and confident, not overly formal or exaggerated.

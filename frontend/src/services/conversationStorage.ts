@@ -33,12 +33,18 @@ function normalizeMessage(value: unknown): ChatMessage | null {
     !statuses.has(value.status as MessageStatus)
   ) return null
 
+  const interrupted = value.status === 'streaming'
   return {
     id: value.id.slice(0, 100),
     role: value.role as ChatMessage['role'],
     content: value.content.slice(0, MAX_MESSAGE_LENGTH),
     createdAt: value.createdAt,
-    status: value.status as MessageStatus,
+    status: interrupted ? 'stopped' : value.status as MessageStatus,
+    ...(interrupted
+      ? { retryable: true }
+      : typeof value.retryable === 'boolean'
+        ? { retryable: value.retryable }
+        : {}),
   }
 }
 
@@ -128,6 +134,54 @@ export function saveConversationStore(store: ConversationStoreV1): boolean {
   } catch {
     return false
   }
+}
+
+export function persistStoppedMessage(
+  conversationId: string,
+  messageId: string,
+  content: string,
+): void {
+  let parsed: unknown
+  try {
+    if (typeof window === 'undefined') return
+    const serialized = window.localStorage.getItem(CONVERSATION_STORAGE_KEY)
+    if (!serialized) return
+    parsed = JSON.parse(serialized) as unknown
+  } catch {
+    return
+  }
+
+  if (!isRecord(parsed) || !Array.isArray(parsed.conversations)) return
+  const rawConversation = parsed.conversations.find(
+    (candidate) => isRecord(candidate) && candidate.id === conversationId,
+  )
+  if (!isRecord(rawConversation) || !Array.isArray(rawConversation.messages)) return
+  const rawMessage = rawConversation.messages.find(
+    (candidate) => isRecord(candidate) && candidate.id === messageId,
+  )
+  if (!isRecord(rawMessage) || rawMessage.status !== 'streaming') return
+
+  const store = normalizeStore(parsed)
+  if (!store) return
+  const normalizedConversation = store.conversations.find(
+    (conversation) => conversation.id === conversationId,
+  )
+  if (!normalizedConversation?.messages.some((message) => message.id === messageId)) return
+
+  const conversations = store.conversations.map((conversation) => {
+    if (conversation.id !== conversationId) return conversation
+
+    return {
+      ...conversation,
+      updatedAt: Math.max(Date.now(), conversation.updatedAt),
+      messages: conversation.messages.map((message) =>
+        message.id === messageId
+          ? { ...message, content, status: 'stopped' as const, retryable: true }
+          : message,
+      ),
+    }
+  })
+  saveConversationStore({ ...store, conversations })
 }
 
 export function createConversationTitle(question: string): string {

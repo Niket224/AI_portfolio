@@ -37,8 +37,10 @@ htmlcov/
 !.env.example
 **/.env
 **/.env.*
+!ai_portfolio/.env.example
 **/.venv/
 **/__pycache__/
 *.py[cod]
+ai_portfolio/backend/chat_state.sqlite3*
 week1/day5/resumes/*
 !week1/day5/resumes/.gitkeep

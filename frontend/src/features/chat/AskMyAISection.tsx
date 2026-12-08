@@ -24,16 +24,19 @@ export function AskMyAISection() {
     deleteConversation,
     selectConversation,
     storageUnavailable,
+    updateMessage,
   } = useConversations()
   const {
     draft,
     error,
     isSending,
     messages,
+    cancelActiveRequest,
     resetTransientState,
+    retryMessage,
     sendQuestion,
     setDraft,
-  } = useChat({ activeConversation, appendMessage, createConversation })
+  } = useChat({ activeConversation, appendMessage, updateMessage, createConversation })
   const messagesContainerRef = useRef<HTMLDivElement>(null)
   const mobileDrawerRef = useRef<HTMLDivElement>(null)
   const mobileMenuTriggerRef = useRef<HTMLButtonElement>(null)
@@ -116,18 +119,25 @@ export function AskMyAISection() {
   }
 
   function handleNewChat() {
+    cancelActiveRequest()
     createConversation()
     resetTransientState()
     messagesContainerRef.current?.scrollTo({ top: 0 })
   }
 
   function handleConversationSelect(conversationId: string) {
+    if (conversationId !== activeConversationId) {
+      cancelActiveRequest()
+    }
     selectConversation(conversationId)
     resetTransientState()
     messagesContainerRef.current?.scrollTo({ top: 0 })
   }
 
   function handleConversationDelete(conversationId: string) {
+    if (conversationId === activeConversationId) {
+      cancelActiveRequest()
+    }
     deleteConversation(conversationId)
     resetTransientState()
     messagesContainerRef.current?.scrollTo({ top: 0 })
@@ -145,7 +155,7 @@ export function AskMyAISection() {
             <ConversationSidebar
               activeConversationId={activeConversationId}
               conversations={conversations}
-              isNewChatDisabled={isSending}
+              isNewChatDisabled={false}
               onDeleteConversation={handleConversationDelete}
               onNewChat={handleNewChat}
               onSelectConversation={handleConversationSelect}
@@ -271,20 +281,26 @@ export function AskMyAISection() {
             ) : (
               <div className="mx-auto w-full max-w-3xl space-y-5 py-2 sm:space-y-6">
                 {messages.map((message) => (
-                  <ChatMessageBubble key={message.id} message={message} />
+                  <ChatMessageBubble
+                    key={message.id}
+                    message={message}
+                    onRetry={() => retryMessage(message.id)}
+                    retryDisabled={isSending}
+                  />
                 ))}
                 {isSending ? <ChatLoadingIndicator /> : null}
-                {error ? (
-                  <div
-                    className="flex items-start gap-2.5 rounded-xl border border-error/25 bg-error/5 p-3 text-sm leading-6 text-error"
-                    role="alert"
-                  >
-                    <span aria-hidden="true" className="mt-1 shrink-0">!</span>
-                    <p>{error}</p>
-                  </div>
-                ) : null}
               </div>
             )}
+            {error ? (
+              <div
+                className="mx-auto mt-4 flex w-full max-w-3xl items-start gap-2.5 rounded-xl border border-error/25 bg-error/5 p-3 text-sm leading-6 text-error"
+                id="chat-error"
+                role="alert"
+              >
+                <span aria-hidden="true" className="mt-1 shrink-0">!</span>
+                <p>{error}</p>
+              </div>
+            ) : null}
           </div>
 
           <div className="shrink-0 border-t border-border bg-canvas px-3 pt-3 pb-[calc(0.75rem+env(safe-area-inset-bottom))] sm:px-6 sm:pt-4">
@@ -294,9 +310,10 @@ export function AskMyAISection() {
                 isSending={isSending}
                 onDraftChange={setDraft}
                 onSubmit={() => void sendQuestion(draft)}
+                onStop={cancelActiveRequest}
               />
               <p className="px-2 pt-2 text-center text-[11px] leading-4 text-muted sm:text-xs">
-                Responses are grounded in my resume and professional profile. Earlier messages stay visible but are not sent with new questions.
+                Responses are grounded in my resume and professional profile. Earlier completed messages in this conversation are used as context.
               </p>
             </div>
           </div>
@@ -324,7 +341,7 @@ export function AskMyAISection() {
             <ConversationSidebar
               activeConversationId={activeConversationId}
               conversations={conversations}
-              isNewChatDisabled={isSending}
+              isNewChatDisabled={false}
               onClose={closeMobileSidebar}
               onDeleteConversation={handleConversationDelete}
               onNavigateAway={() => closeMobileSidebar(false)}
